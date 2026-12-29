@@ -1,0 +1,16 @@
+share of US work hours automated by 2030, weighted by 2022 employment
+scenario	without_genai	with_genai	gap_points
+earliest	0.011048	0.023023	1.1975
+latest	0.000377	0.000377	0.0000
+midpoint	0.005712	0.011700	0.5988
+without genai, earliest: activities with a solution by 2030: 414; occupation-activity pairs economically feasible: 4084 of 20534
+without genai, latest: activities with a solution by 2030: 3; occupation-activity pairs economically feasible: 31 of 20534
+with genai, earliest: activities with a solution by 2030: 907; occupation-activity pairs economically feasible: 8945 of 20534
+with genai, latest: activities with a solution by 2030: 3; occupation-activity pairs economically feasible: 31 of 20534
+occupations: 817
+activities: 2000
+blank_frequency_rows: 613
+hardware_activities: 1488
+feasible_today_activities: 171
+onet_without_employment: 0
+soc_without_activities: 0

@@ -1,0 +1,22 @@
+PASSED	T1 toy case by hand	without earliest 0.250000 vs 0.250000; without latest 0.012528 vs 0.012528; without midpoint 0.131264 vs 0.131264; with earliest 0.625563 vs 0.625563; with latest 0.012528 vs 0.012528; with midpoint 0.319045 vs 0.319045; gap midpoint 0.187781 vs 0.187781; category C midpoint equals the total
+PASSED	T1b toy with wage growth (US 3, Country A 5 percent a year), by hand	without earliest 0.250000 vs 0.250000; without latest 0.013449 vs 0.013449; without midpoint 0.131725 vs 0.131725; with earliest 0.625563 vs 0.625563; with latest 0.013449 vs 0.013449; with midpoint 0.319506 vs 0.319506
+PASSED	T1c toy whose update reaches 2030 in the late scenario, by hand	without earliest 0.250000 vs 0.250000; without latest 0.012528 vs 0.012528; without midpoint 0.131264 vs 0.131264; with earliest 0.625563 vs 0.625563; with latest 0.037611 vs 0.037611; with midpoint 0.331587 vs 0.331587
+PASSED	T2 midpoint on printed range 3.7 to 55.3	29.50 vs printed 29.5
+PASSED	T2 midpoint without, printed range less the labels 15 and 1	21.50 vs printed 21.5
+PASSED	T3 update names a capability outside the survey's list	stops
+PASSED	T3 update row with no 2017 row	stops
+PASSED	T3 update row with a blank year	stops
+PASSED	T3 update repeats a row	stops
+PASSED	T3 the toy's progression is unchanged after a run	2028 kept
+PASSED	T4 planted (a) update written into the wrong scenario column	caught
+PASSED	T4 planted (b) overlay leaks into the variant without generative AI	caught
+PASSED	T4 planted (c) updated solution times used without generative AI	caught
+PASSED	T4 planted (d) categories weighted by occupation count, not employment	caught
+PASSED	T4 planted (e) update written into the early column only (added at the second check)	caught
+PASSED	T4 planted (f) US wage path counted from 2016, the base of the reused code (added at the second check)	caught
+PASSED	T4 planted (g) US wage growth left out (added at the second check)	caught
+PASSED	T5 no-op update gives a gap of exactly 0	{'earliest': 0.0, 'latest': 0.0, 'midpoint': 0.0}
+PASSED	T6 with >= without in every scenario (made-up update only moves years earlier)	earliest 0.011048 -> 0.023023; latest 0.000377 -> 0.000377; midpoint 0.005712 -> 0.011700
+PASSED	T6 employment-weighted mean of category shares = all sectors (without)	0.005712383 vs 0.005712383
+PASSED	T6 employment-weighted mean of category shares = all sectors (with)	0.011700032 vs 0.011700032
+PASSED	T7 clean copy: same made-up files and same outputs	inputs True, outputs True

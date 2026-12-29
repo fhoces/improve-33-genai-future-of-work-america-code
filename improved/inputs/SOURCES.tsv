@@ -1,0 +1,14 @@
+file	public address	date	sha256
+made-up/activity_capability.csv	made up by test/make_fake.py, seed 33 (no real data)	2026-12-28	6e9d7a6152ce5c71338e0577c078315c0efcabd941d7d5556e1baccce9f6915a
+made-up/capability_progression.csv	made up by test/make_fake.py, seed 33 (no real data)	2026-12-28	4c88dc0270fddd2d054b0f7bfb3ee2d2eac9f18ccf971b4ec52f8a2a14ff89f5
+made-up/capability_tech_level.csv	made up by test/make_fake.py, seed 33 (no real data)	2026-12-28	9e7368284f728872bf770b7228d26b22c64719ac97ccd62f2d06b2fb9be2645e
+made-up/country_wages.csv	made up by test/make_fake.py, seed 33 (no real data)	2026-12-28	a9f87d828b4052b04546ade001445931a6a3b136224e562fd595ed3802727abe
+made-up/genai_capability_update.csv	made up by test/make_fake.py, seed 33 (no real data)	2026-12-28	8a96641b5c9969832543c2bf6447a8d2162e91e0d7a4c86f01eda47f75d86e3a
+made-up/occupation_activity.csv	made up by test/make_fake.py, seed 33 (no real data)	2026-12-28	048bfbba3cd096359c9d4f4987e200359181d5b95373eb6912e1a42ba7f05fbb
+made-up/occupation_category.csv	made up by test/make_fake.py, seed 33 (no real data)	2026-12-28	0035463e39c8a2e7be823eced4a5d6971a63039d6361940282d6d44fff5b7b19
+made-up/occupation_employment.csv	made up by test/make_fake.py, seed 33 (no real data)	2026-12-28	ffac99d32a183947553f2868069cdd42992f3e2bdcee8d1420c16e40fe234a1d
+made-up/solutions_genai.csv	made up by test/make_fake.py, seed 33 (no real data)	2026-12-28	2c6c1169084880ae2b110de627c11c8fc5e4297fb6bae26e94b5965b68eb581f
+made-up/solutions.csv	made up by test/make_fake.py, seed 33 (no real data)	2026-12-28	cf6b6c65c15567b707b0a8a0c2510f819e2a96b842033aa6ef4be56a19ea99fe
+real: occupation_activity.csv	O*NET database (detailed work activities, task frequencies), https://www.onetcenter.org/database.html; release used by the authors not stated	not obtained	
+real: occupation_employment.csv	BLS Occupational Employment Statistics, national, May 2022, https://www.bls.gov/oes/tables.htm (refuses scripts; download in a browser)	not obtained	
+real: activity_capability.csv, capability_tech_level.csv, capability_progression.csv, genai_capability_update.csv, solutions.csv, solutions_genai.csv, country_wages.csv, occupation_category.csv	held by the authors, not published	not obtained	
