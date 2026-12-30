@@ -5,8 +5,8 @@
 | Study | Generative AI and the future of work in America |
 | Authors | Kweilin Ellingrud, Saurabh Sanghvi, Gurneet Singh Dandona, Anu Madgavkar, Michael Chui, Olivia White and Paige Hasebe (McKinsey Global Institute), 2023 |
 | Version used | Full report, July 2023 (76-page PDF from https://www.mckinsey.com/mgi/our-research/generative-ai-and-the-future-of-work-in-america; the census copy of 16 November 2026 was used, the page did not answer the census project's script on 28 December 2026) |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written from the report and the technical appendix it cites, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written from the report and the technical appendix it cites, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 5.90 dollars at API list prices: 2.68 for the searches, the code and its checks and 3.22 for the second check and this repository |
